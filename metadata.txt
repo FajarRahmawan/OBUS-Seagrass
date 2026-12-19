@@ -1,0 +1,19 @@
+[general]
+name=OBUS
+qgisMinimumVersion=3.2
+qgisMaximumVersion=4.99
+supportsQt6=True
+description=Plugin QGIS untuk Manajemen Data GEE, Klasifikasi Habitat Bentik (ML & Allen Coral Atlas), Kerapatan Lamun, dan Stok Karbon Biru (Kepmen KP No. 90/2025).
+version=1.0
+author=Fajar Rahmawan
+email=fajarrahmawan@petaalam.my.id
+homepage=https://www.petaalam.my.id
+about=Toolbox terintegrasi untuk pemetaan habitat bentik, koreksi kolom perairan, klasifikasi Machine Learning, kerapatan lamun (NDAVI/NDVI/GNDVI/SAVI), serta estimasi AGB, BGB, dan Total Carbon Stock (TCS) sesuai Keputusan Menteri Kelautan dan Perikanan No. 90 Tahun 2025.
+tracker=https://github.com/FajarRahmawan/OBUS-Seagrass/issues
+repository=https://github.com/FajarRahmawan/OBUS-Seagrass
+category=Plugins
+icon=icon.png
+experimental=False
+deprecated=False
+license=GPLv2
+tags=MachineLearning,Seagrass,Obus,GEE
